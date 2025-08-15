@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Division – Vultures</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <img src="images/logo.png" alt="Vultures logo">
+      <strong>VULTURES</strong>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="leadership.html">Leadership</a></li>
+      <li><a href="ranks.html">Ranks & Roles</a></li>
+      <li><a href="join.html">Join Us</a></li>
+      <li><a href="sales.html">Sales Division</a></li>
+      <li><a href="contracts.html">Contracts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+
+<section class="hero">
+  <img src="images/sales-poster.png" alt="Join the Sales Division">
+  <div class="overlay">
+    <h1>Sales Division</h1>
+    <p class="tag">Join the Sales Division</p>
+  </div>
+</section>
+
+<section class="split">
+  <div class="card">
+    <h2>Role Description</h2>
+    <p><strong>Sales Representatives are the lifeblood of our contract flow.</strong> They are the negotiators, the smooth talkers, the ones who make sure the Vultures’ blades stay busy and well‑paid. Your job is to find clients, secure contracts, and bring them to the Contract Overseer for review.</p>
+    <ul>
+      <li>Exclusive path: Sales Reps cannot be Operators.</li>
+      <li>Chain: Sales Rep ➜ Contract Overseer (final approval) ➜ Patriarch (assigns operators).</li>
+      <li>Commission: 10% on contracts you personally secure.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Apply</h2>
+    <form id="salesForm" data-kind="sales">
+      <div class="form-row">
+        <div><label>PSN Name</label><input required name="psn"></div>
+        <div><label>Discord</label><input required name="discord"></div>
+      </div>
+      <label>Why do you want to join the Sales Division?</label>
+      <textarea required name="why" rows="4"></textarea>
+      <div class="form-row">
+        <div><label>Are you 18 or older?</label>
+          <select required name="age18"><option value="">Select…</option><option>Yes</option><option>No</option></select></div>
+        <div><label>Do you have a working microphone?</label>
+          <select required name="mic"><option value="">Select…</option><option>Yes</option><option>No</option></select></div>
+      </div>
+      <div class="notice">
+        <label><input type="checkbox" required name="agree_tc"> I agree to the Terms & Conditions and Payment Policy.</label><br>
+        <label><input type="checkbox" required name="agree_rp"> I understand the Vultures is a roleplay group; all interactions are RP.</label><br>
+        <label><input type="checkbox" required name="agree_exclusive"> I understand this is an exclusive role (not an Operator).</label><br>
+        <label><input type="checkbox" required name="agree_commission"> I understand commission is 10% only on contracts I personally secure.</label>
+      </div>
+      <p><button class="button" type="submit">Submit Sales Application</button></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="grid">
+    <div>
+      <strong>Vultures Mercenary Company</strong><br>
+      <small class="mono">Spanish Fort, Alabama (US-Central)</small>
+    </div>
+    <div>
+      <small>Roleplay group. All interactions are for roleplay purposes only.</small>
+    </div>
+    <div>
+      <small>&copy; 2025 Vultures. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
